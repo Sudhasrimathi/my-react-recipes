@@ -1,0 +1,39 @@
+.container {
+    width: 500px;
+    height: 500px;
+    margin-left: 250px;
+    background: #f9f9f9;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+
+
+}
+.form_container{
+    padding: 50px;
+}
+.input {
+     width: 90%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-top: 40px;
+}
+.message{
+    margin: 5px 0 10px;
+  font-size: 13px;
+  color:  red;
+}
+.container button{
+    width: 95%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 40px;
+
+}
