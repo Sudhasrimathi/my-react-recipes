@@ -1,0 +1,8 @@
+.container {
+      width: 500px;
+      height: 500px;
+      justify-content: center;
+      color: antiquewhite;
+      border: 1px solid red;
+}
+ 

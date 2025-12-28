@@ -1,0 +1,13 @@
+.input-field {
+  width: 30%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #8a8888;
+  border-radius: 5px;
+  font-size: 14px;
+  color: black;
+  display: block;
+}
+.input ::placeholder{
+    color: #555;
+}
